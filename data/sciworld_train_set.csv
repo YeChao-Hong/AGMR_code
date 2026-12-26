@@ -1,0 +1,73 @@
+"determine if unknown substance T is electrically conductive. The unknown substance T is located around the workshop. First, focus on the unknown substance T. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box",10_425,10_426,10_431,10_441,10_429
+"determine if unknown substance S is electrically conductive. The unknown substance S is located around the workshop. First, focus on the unknown substance S. If it is electrically conductive, place it in the green box. If it is electrically nonconductive, place it in the blue box",10_406,10_411,10_422,10_281,10_426
+"determine if unknown substance S is electrically conductive. The unknown substance S is located around the workshop. First, focus on the unknown substance S. If it is electrically conductive, place it in the blue box. If it is electrically nonconductive, place it in the orange box",10_422,10_406,10_411,10_302,10_312
+"determine if unknown substance O is electrically conductive. The unknown substance O is located around the workshop. First, focus on the unknown substance O. If it is electrically conductive, place it in the orange box. If it is electrically nonconductive, place it in the yellow box",10_303,10_323,10_314,10_302,10_312
+"determine if unknown substance N is electrically conductive. The unknown substance N is located around the workshop. First, focus on the unknown substance N. If it is electrically conductive, place it in the yellow box. If it is electrically nonconductive, place it in the purple box",10_279,10_289,10_299,10_281,10_429
+"find a(n) animal. First, focus on the thing. Then, move it to the orange box in the living room",11_135,11_165,11_195,11_45,11_75
+"find a(n) animal. First, focus on the thing. Then, move it to the yellow box in the living room",11_166,11_76,11_136,11_112,11_22
+"find a(n) animal. First, focus on the thing. Then, move it to the purple box in the living room",11_17,11_107,11_167,11_77,11_137
+"find a(n) animal. First, focus on the thing. Then, move it to the red box in the bedroom",11_108,11_138,11_102,11_132,11_222
+"find a(n) animal. First, focus on the thing. Then, move it to the green box in the bedroom",11_109,11_19,11_49,11_193,11_223
+"find a(n) animal. First, focus on the thing. Then, move it to the blue box in the bedroom",11_170,11_200,11_140,11_104,11_164
+"find a(n) animal. First, focus on the thing. Then, move it to the orange box in the bedroom",11_141,11_21,11_201,11_135,11_165
+"find a(n) animal. First, focus on the thing. Then, move it to the yellow box in the bedroom",11_22,11_112,11_82,11_166,11_76
+"find a(n) animal. First, focus on the thing. Then, move it to the purple box in the bedroom",11_113,11_143,11_203,11_83,11_23
+"find a(n) animal. First, focus on the thing. Then, move it to the red box in the workshop",11_24,11_114,11_144,11_174,11_84
+"find a(n) living thing. First, focus on the thing. Then, move it to the orange box in the living room",12_135,12_15,13_105,13_135,13_195
+"find a(n) living thing. First, focus on the thing. Then, move it to the yellow box in the living room",12_46,12_106,12_136,12_16,12_76
+"find a(n) living thing. First, focus on the thing. Then, move it to the purple box in the living room",12_107,12_167,12_47,12_77,12_143
+"find a(n) living thing. First, focus on the thing. Then, move it to the red box in the bedroom",12_48,12_108,12_138,12_18,12_78
+"find a(n) living thing. First, focus on the thing. Then, move it to the green box in the bedroom",12_19,12_199,12_169,12_49,13_139
+"find a(n) living thing. First, focus on the thing. Then, move it to the blue box in the bedroom",12_110,12_140,12_200,13_110,13_200
+"find a(n) living thing. First, focus on the thing. Then, move it to the orange box in the bedroom",12_141,12_201,12_21,12_51,12_81
+"find a(n) living thing. First, focus on the thing. Then, move it to the yellow box in the bedroom",12_142,12_172,13_202,13_172,13_22
+"find a(n) living thing. First, focus on the thing. Then, move it to the purple box in the bedroom",12_143,12_203,12_167,12_47,12_107
+"find a(n) living thing. First, focus on the thing. Then, move it to the red box in the workshop",12_114,12_144,12_204,12_24,12_84
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the living room",13_105,13_135,13_195,13_45,12_135
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the living room",13_16,13_196,13_46,13_76,12_106
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the purple box in the living room",13_167,13_107,13_47,13_113,13_23
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the bedroom",13_18,13_48,12_108,12_138,12_18
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the green box in the bedroom",13_139,13_169,13_199,13_49,13_79
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the blue box in the bedroom",13_110,13_200,13_80,13_14,13_224
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the orange box in the bedroom",13_111,13_171,13_201,13_21,13_51
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the yellow box in the bedroom",13_202,13_172,13_22,13_52,12_172
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the purple box in the bedroom",13_53,13_113,13_23,13_107,13_47
+"find a(n) non-living thing. First, focus on the thing. Then, move it to the red box in the workshop",13_114,12_114,12_144,12_204,12_24
+"find a(n) plant. First, focus on the thing. Then, move it to the orange box in the living room",14_135,14_105,14_165,14_171,14_81
+"find a(n) plant. First, focus on the thing. Then, move it to the yellow box in the living room",14_106,14_16,14_76,14_142,14_52
+"find a(n) plant. First, focus on the thing. Then, move it to the purple box in the living room",14_137,14_167,14_17,14_47,14_77
+"find a(n) plant. First, focus on the thing. Then, move it to the red box in the bedroom",14_108,14_18,14_78,14_132,14_102
+"find a(n) plant. First, focus on the thing. Then, move it to the green box in the bedroom",14_109,14_169,14_19,14_49,14_133
+"find a(n) plant. First, focus on the thing. Then, move it to the blue box in the bedroom",14_200,14_50,14_194,14_104,14_164
+"find a(n) plant. First, focus on the thing. Then, move it to the orange box in the bedroom",14_171,14_81,14_105,14_165,14_135
+"find a(n) plant. First, focus on the thing. Then, move it to the yellow box in the bedroom",14_142,14_52,14_106,14_16,14_76
+"find a(n) plant. First, focus on the thing. Then, move it to the purple box in the bedroom",14_143,14_173,14_23,14_83,14_203
+"find a(n) plant. First, focus on the thing. Then, move it to the red box in the workshop",14_114,14_144,14_84,14_24,14_175
+"grow a orange plant from seed. Seeds can be found in the kitchen. First, focus on a seed. Then, make changes to the environment that grow the plant until it reaches the reproduction life stage",16_90,16_91,16_92,16_72,16_73
+"use chemistry to create orange paint. When you are done, focus on the orange paint",18_12,18_13,18_14,18_15,18_16
+"use chemistry to create red-orange paint. When you are part-way done, focus on the intermediate (secondary color) paint you created.  When you are completely done, focus on the orange paint",19_12,19_13,19_14,19_15,19_16
+"use chemistry to create green-blue paint. When you are part-way done, focus on the intermediate (secondary color) paint you created.  When you are completely done, focus on the green paint",19_0,19_1,19_2,19_3,19_4
+find the animal with the longest life span.  The animals are in the 'outside' location.  Focus on the animal with the longest life span,20_1,20_10,20_11,20_12,20_13
+"find the animal with the longest life span, then the shortest life span. First, focus on the animal with the longest life span.  Then, focus on the animal with the shortest life span. The animals are in the 'outside' location",21_0,21_1,21_10,21_11,21_12
+find the animal with the shortest life span.  The animals are in the 'outside' location.  Focus on the animal with the shortest life span,22_0,22_17,22_18,22_19,22_20
+"focus on the 4 life stages of the turtle, starting from earliest to latest",23_0,23_2,23_5,23_4,23_3
+"focus on the 4 life stages of the crocodile, starting from earliest to latest",23_2,23_0,23_5,23_4,23_3
+"focus on the 3 life stages of the beaver, starting from earliest to latest",23_3,23_4,23_1,23_5,23_2
+"focus on the life stages of the avocado plant, starting from earliest to latest. The plants are located outside",24_2,24_3,24_1,24_0,16_30
+"focus on the life stages of the apricot plant, starting from earliest to latest. The plants are located outside",24_1,24_0,24_2,24_3,16_66
+"focus on the life stages of the apple plant, starting from earliest to latest. The plants are located outside",24_0,24_1,24_3,24_2,16_12
+"measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 0.0 degrees, place it in the yellow box. If the unknown substance B temperature is below 0.0 degrees, place it in the purple box. The boxes are located around the bathroom",6_347,6_401,6_311,6_359,6_330
+"measure the temperature of metal fork, which is located around the bathroom. First, focus on the thermometer. Next, focus on the metal fork. If the metal fork temperature is above 200.0 degrees, place it in the green box. If the metal fork temperature is below 200.0 degrees, place it in the blue box. The boxes are located around the living room",6_228,6_187,6_90,6_267,6_86
+"measure the temperature of metal fork, which is located around the living room. First, focus on the thermometer. Next, focus on the metal fork. If the metal fork temperature is above 0.0 degrees, place it in the green box. If the metal fork temperature is below 0.0 degrees, place it in the blue box. The boxes are located around the bedroom",6_91,6_221,6_219,6_156,6_22
+"measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 0.0 degrees, place it in the orange box. If the unknown substance B temperature is below 0.0 degrees, place it in the yellow box. The boxes are located around the bedroom",6_330,6_370,6_343,6_359,6_206
+"measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 200.0 degrees, place it in the blue box. If the unknown substance B temperature is below 200.0 degrees, place it in the orange box. The boxes are located around the living room",6_286,6_335,6_399,6_370,6_343
+"measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 0.0 degrees, place it in the yellow box. If the unknown substance B temperature is below 0.0 degrees, place it in the purple box. The boxes are located around the living room",6_311,6_359,6_347,6_401,6_2
+"measure the temperature of metal fork, which is located around the bedroom. First, focus on the thermometer. Next, focus on the metal fork. If the metal fork temperature is above 200.0 degrees, place it in the orange box. If the metal fork temperature is below 200.0 degrees, place it in the yellow box. The boxes are located around the bathroom",6_86,6_267,6_22,6_156,6_187
+"measure the temperature of unknown substance B, which is located around the bathroom. First, focus on the thermometer. Next, focus on the unknown substance B. If the unknown substance B temperature is above 50.0 degrees, place it in the blue box. If the unknown substance B temperature is below 50.0 degrees, place it in the orange box. The boxes are located around the bathroom",6_399,6_335,6_343,6_270,6_286
+"turn on the green light bulb. First, focus on the green light bulb. Then, create an electrical circuit that powers it on",7_6,7_7,8_7,8_5,8_4
+"turn on the green light bulb by powering it using a nonrenewable power source. First, focus on the green light bulb. Then, create an electrical circuit that powers it on",8_7,8_5,8_4,7_6,7_7
+"turn on the green light bulb by powering it using a renewable power source. First, focus on the green light bulb. Then, create an electrical circuit that powers it on",8_4,8_5,8_7,8_0,8_2
+"turn on the green light bulb by powering it using a nonrenewable power source. First, focus on the green light bulb. Then, create an electrical circuit that powers it on",8_7,8_5,8_4,7_6,7_7
+"determine if aluminum foil is electrically conductive. The aluminum foil is located around the workshop. First, focus on the aluminum foil. If it is electrically conductive, place it in the red box. If it is electrically nonconductive, place it in the green box",9_20,9_11,9_16,9_6,9_4
+"determine if aluminum foil is electrically conductive. The aluminum foil is located around the workshop. First, focus on the aluminum foil. If it is electrically conductive, place it in the green box. If it is electrically nonconductive, place it in the blue box",9_11,9_16,9_6,9_20,9_4
+"determine if aluminum foil is electrically conductive. The aluminum foil is located around the workshop. First, focus on the aluminum foil. If it is electrically conductive, place it in the yellow box. If it is electrically nonconductive, place it in the purple box",9_4,9_23,9_20,9_11,9_16

@@ -1,0 +1,100 @@
+{
+    "meta": {
+        "steps": 10,
+        "reward": true,
+        "finished": true,
+        "success": true,
+        "terminate_reason": "success",
+        "error": "eval_agent/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Egg-None-GarbageCan-10/trial_T20190908_113610_425142/game.tw-pddl",
+        "memory_used": false,
+        "memory_match_method": null,
+        "memory_matched_task": null,
+        "memory_similarity": null
+    },
+    "conversations": [
+        {
+            "from": "human",
+            "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. \nFor each of your turn, you will be given the observation of the last turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\\nAction: your next action\".\n\nThe available actions are:\n1. go to {recep}\n2. take {obj} from {recep}\n3. put {obj} in/on {recep}\n4. open {recep}\n5. close {recep}\n6. toggle {obj} {recep}\n7. clean {obj} with {recep}\n8. heat {obj} with {recep}\n9. cool {obj} with {recep}\nwhere {obj} and {recep} correspond to objects and receptacles.\nAfter your each turn, the environment will give you immediate feedback based on which you plan your next few steps. if the envrionment output \"Nothing happened\", that means the previous action is invalid and you should try more options.\n\nYour response should use the following format:\n\nThought: <your thoughts>\nAction: <your next action>\nNow, here is the task.\nYou are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nYour task is to: heat some egg and put it in garbagecan."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The task is to heat some egg and put it in the garbagecan. First, I need to find an egg. Eggs are likely to be found in the fridge or on the countertop. I will start by checking the fridge.\nAction: go to fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The fridge 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The fridge is closed, so I need to open it to check if there is an egg inside.\nAction: open fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, a bowl 2, a bowl 1, a bread 1, a lettuce 1, a plate 1, and a tomato 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no egg in the fridge. I will now check the countertops.\nAction: go to countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 1, you see a egg 1, and a soapbottle 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I found an egg on the countertop 1. Now I need to take the egg and heat it in the microwave.\nAction: take egg 1 from countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You pick up the egg 1 from the countertop 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Now that I have the egg, I need to go to the microwave to heat it.\nAction: go to microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The microwave 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The microwave is closed, so I need to open it before I can heat the egg.\nAction: open microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the microwave 1. The microwave 1 is open. In it, you see a apple 1, and a cup 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The microwave is open, now I can heat the egg.\nAction: heat egg 1 with microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You heat the egg 1 using the microwave 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The egg has been heated. Now I need to put it in the garbage can.\nAction: go to garbagecan 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the garbagecan 1, you see a lettuce 3, and a papertowelroll 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The garbage can is ready to receive the heated egg. I will now put the egg inside.\nAction: put egg 1 in garbagecan 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the egg did not fit or the action was not recognized. I will try to put the egg in the garbage can again.\nAction: put egg 1 in/on garbagecan 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You put the egg 1 in/on the garbagecan 1."
+        }
+    ]
+}

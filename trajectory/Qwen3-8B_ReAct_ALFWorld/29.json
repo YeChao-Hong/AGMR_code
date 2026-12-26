@@ -1,0 +1,310 @@
+{
+    "meta": {
+        "steps": 36,
+        "reward": true,
+        "finished": true,
+        "success": true,
+        "terminate_reason": "success",
+        "error": "eval_agent/data/alfworld/json_2.1.1/valid_unseen/pick_clean_then_place_in_recep-Pan-None-CounterTop-10/trial_T20190908_032518_891433/game.tw-pddl",
+        "memory_used": false,
+        "memory_match_method": null,
+        "memory_matched_task": null,
+        "memory_similarity": null,
+        "attention_matrix": null,
+        "normed_attention_matrix": null
+    },
+    "conversations": [
+        {
+            "from": "human",
+            "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. \nFor each of your turn, you will be given the observation of the last turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\\nAction: your next action\".\n\nThe available actions are:\n1. go to {recep}\n2. take {obj} from {recep}\n3. put {obj} in/on {recep}\n4. open {recep}\n5. close {recep}\n6. toggle {obj} {recep}\n7. clean {obj} with {recep}\n8. heat {obj} with {recep}\n9. cool {obj} with {recep}\nwhere {obj} and {recep} correspond to objects and receptacles.\nAfter your each turn, the environment will give you immediate feedback based on which you plan your next few steps. if the envrionment output \"Nothing happened\", that means the previous action is invalid and you should try more options.\n\nYour response should use the following format:\n\nThought: <your thoughts>\nAction: <your next action>\nNow, here is the task.\nYou are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nYour task is to: clean some pan and put it in countertop."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to find a pan to clean and then place it on a countertop. I should first search for a pan in the environment, which might be in a cabinet, drawer, or shelf. I will start by checking the cabinets.  \nAction: go to cabinet 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 1, you see a plate 1, and a vase 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 1 does not contain a pan. I will check the next cabinet to see if a pan is there.  \nAction: go to cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 2 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 2 is closed, so I need to open it to check its contents.  \nAction: open cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 2 is empty. I will move to the next cabinet and check its contents.  \nAction: go to cabinet 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 3, you see a peppershaker 1, and a soapbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 3 does not contain a pan. I will check the next cabinet to see if a pan is there.  \nAction: go to cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 4, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 4 is empty. I will check the next cabinet to see if a pan is there.  \nAction: go to cabinet 5"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 5 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 5 is closed, so I need to open it to check its contents.  \nAction: open cabinet 5"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 5. The cabinet 5 is open. In it, you see a peppershaker 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 5 does not contain a pan. I will check the next cabinet to see if a pan is there.  \nAction: go to cabinet 6"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 6 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 6 is closed, so I need to open it to check its contents.  \nAction: open cabinet 6"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 6. The cabinet 6 is open. In it, you see a glassbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: None of the cabinets contain a pan. I will now check the drawers, as pans are often stored there. I will start with drawer 1.  \nAction: go to drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Drawer 1 is closed, so I need to open it to check its contents.  \nAction: open drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 1. The drawer 1 is open. In it, you see a creditcard 1, and a fork 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Drawer 1 does not contain a pan. I will check the next drawer to see if a pan is there.  \nAction: go to drawer 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 2 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Drawer 2 is closed, so I need to open it to check its contents.  \nAction: open drawer 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 2. The drawer 2 is open. In it, you see a creditcard 2, a dishsponge 1, and a spatula 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Drawer 2 does not contain a pan. I will check the next drawer to see if a pan is there.  \nAction: go to drawer 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 3 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Drawer 3 is closed, so I need to open it to check its contents.  \nAction: open drawer 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 3. The drawer 3 is open. In it, you see a saltshaker 1, and a spoon 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: None of the drawers contain a pan. I will now check the shelves, as pans might be stored there. I will start with shelf 1.  \nAction: go to shelf 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 1, you see a mug 3."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 1 does not contain a pan. I will check the next shelf to see if a pan is there.  \nAction: go to shelf 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 2, you see a cellphone 1, and a papertowelroll 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 2 does not contain a pan. I will check the next shelf to see if a pan is there.  \nAction: go to shelf 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 3, you see a vase 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: None of the shelves contain a pan. I will now check the sink basin, as pans might be found there if they are dirty or being cleaned.  \nAction: go to sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the sinkbasin 1, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The sink basin is empty. I will now check the countertops, as pans might be placed there temporarily. I will start with countertop 1.  \nAction: go to countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 1, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Countertop 1 is empty. I will check the next countertop to see if a pan is there.  \nAction: go to countertop 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 2, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Countertop 2 is empty. I will check the next countertop to see if a pan is there.  \nAction: go to countertop 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 3, you see a bread 2, a bread 1, a butterknife 2, a butterknife 1, a dishsponge 2, a houseplant 1, a knife 2, a knife 1, a plate 3, a spatula 3, a spatula 2, a spoon 3, a spoon 2, a statue 1, and a tomato 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Countertop 3 does not contain a pan. I will now check the fridge, as pans might be stored there if they are part of a set or if they are dirty.  \nAction: go to fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The fridge 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The fridge is closed, so I need to open it to check its contents.  \nAction: open fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the fridge 1. The fridge 1 is open. In it, you see a apple 2, a apple 1, a bowl 2, a bowl 1, a cup 2, a cup 1, a lettuce 1, a mug 2, a mug 1, a plate 2, and a potato 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The fridge does not contain a pan. I will now check the microwave, as pans might be stored there if they are used for heating.  \nAction: go to microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The microwave 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The microwave is closed, so I need to open it to check its contents.  \nAction: open microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the microwave 1. The microwave 1 is open. In it, you see a potato 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The microwave does not contain a pan. I will now check the stove burners, as pans are often used on them. I will start with stoveburner 1.  \nAction: go to stoveburner 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the stoveburner 1, you see a pot 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Stoveburner 1 contains a pot, but not a pan. I will check the next stoveburner to see if a pan is there.  \nAction: go to stoveburner 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the stoveburner 2, you see a pan 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I found a pan on stoveburner 2. Now I need to clean it and place it on a countertop. I will take the pan first.  \nAction: take pan 1 from stoveburner 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You pick up the pan 1 from the stoveburner 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I have the pan. Now I need to clean it. The sink is the appropriate place to clean a pan, so I will go to the sink basin.  \nAction: go to sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the sinkbasin 1, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The sink basin is empty, but I can still clean the pan here. I will use the sink basin to clean the pan.  \nAction: clean pan 1 with sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You clean the pan 1 using the sinkbasin 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The pan is now clean. I need to place it on a countertop as per the task goal. I will choose countertop 1 for this purpose.  \nAction: put pan 1 in/on countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The pan cannot be placed on countertop 1. I will try placing it on a different countertop, such as countertop 2 or countertop 3. I will attempt countertop 2 first.  \nAction: put pan 1 in/on countertop 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The pan cannot be placed on countertop 2. I will try placing it on countertop 3, which is the last remaining countertop.  \nAction: put pan 1 in/on countertop 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The pan cannot be placed on any countertop. I must have made a mistake in the process. Let me double-check if I have the pan and if I am at the correct location to place it.  \nAction: go to countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 1, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I am at countertop 1, and it is empty. I should try placing the pan here again, as the previous attempts may have failed due to an error.  \nAction: put pan 1 in/on countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You put the pan 1 in/on the countertop 1."
+        }
+    ]
+}

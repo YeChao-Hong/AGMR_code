@@ -1,0 +1,238 @@
+{
+    "meta": {
+        "steps": 27,
+        "reward": true,
+        "finished": true,
+        "success": true,
+        "terminate_reason": "success",
+        "error": "eval_agent/data/alfworld/json_2.1.1/valid_unseen/pick_and_place_simple-Watch-None-Safe-219/trial_T20190907_074556_124850/game.tw-pddl",
+        "memory_used": false,
+        "memory_match_method": null,
+        "memory_matched_task": null,
+        "memory_similarity": null,
+        "attention_matrix": null,
+        "normed_attention_matrix": null
+    },
+    "conversations": [
+        {
+            "from": "human",
+            "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. \nFor each of your turn, you will be given the observation of the last turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\\nAction: your next action\".\n\nThe available actions are:\n1. go to {recep}\n2. take {obj} from {recep}\n3. put {obj} in/on {recep}\n4. open {recep}\n5. close {recep}\n6. toggle {obj} {recep}\n7. clean {obj} with {recep}\n8. heat {obj} with {recep}\n9. cool {obj} with {recep}\nwhere {obj} and {recep} correspond to objects and receptacles.\nAfter your each turn, the environment will give you immediate feedback based on which you plan your next few steps. if the envrionment output \"Nothing happened\", that means the previous action is invalid and you should try more options.\n\nYour response should use the following format:\n\nThought: <your thoughts>\nAction: <your next action>\nNow, here is the task.\nYou are in the middle of a room. Looking quickly around you, you see a armchair 1, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a drawer 5, a drawer 4, a drawer 3, a drawer 2, a drawer 1, a dresser 1, a garbagecan 1, a safe 1, a shelf 12, a shelf 11, a shelf 10, a shelf 9, a shelf 8, a shelf 7, a shelf 6, a shelf 5, a shelf 4, a shelf 3, a shelf 2, a shelf 1, a sidetable 1, and a sofa 1.\nYour task is to: put some watch on safe."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to find a watch and then place it in the safe. First, I should search for the watch in the environment. I will start by checking the shelves, cabinets, and drawers, as these are common places to store watches. I'll begin with shelf 1.  \nAction: go to shelf 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 1, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 1 is empty. I will move to shelf 2 to continue searching for the watch.  \nAction: go to shelf 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 2, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 2 is also empty. I will continue searching by moving to shelf 3.  \nAction: go to shelf 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I must be in the wrong location or the shelves might not have the watch. I will continue searching by moving to shelf 4.  \nAction: go to shelf 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 4, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 4 is empty. I will continue searching by moving to shelf 5.  \nAction: go to shelf 5"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 5, you see a keychain 3."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I did not find a watch on shelf 5. I will continue searching by moving to shelf 6.  \nAction: go to shelf 6"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 6, you see a creditcard 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I did not find a watch on shelf 6. I will continue searching by moving to shelf 7.  \nAction: go to shelf 7"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 7, you see a statue 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I did not find a watch on shelf 7. I will continue searching by moving to shelf 8.  \nAction: go to shelf 8"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 8, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 8 is empty. I will continue searching by moving to shelf 9.  \nAction: go to shelf 9"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 9, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Shelf 9 is empty. I will continue searching by moving to shelf 10.  \nAction: go to shelf 10"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 10, you see a creditcard 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I did not find a watch on shelf 10. I will continue searching by moving to shelf 11.  \nAction: go to shelf 11"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 11, you see a cellphone 3."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I did not find a watch on shelf 11. I will continue searching by moving to shelf 12.  \nAction: go to shelf 12"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 12, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I have checked all the shelves and did not find a watch. I will now check the cabinets, as they are also common places to store watches. I will start with cabinet 1.  \nAction: go to cabinet 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 1 is closed, so I need to open it to check its contents.  \nAction: open cabinet 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 1. The cabinet 1 is open. In it, you see a tissuebox 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 1 contains a tissuebox, but no watch. I will move to cabinet 2 to continue searching.  \nAction: go to cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I must be in the wrong location. I will go to cabinet 2 directly to check its contents.  \nAction: go to cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to check the state of cabinet 2. If it is closed, I should open it. If it is already open, I can inspect its contents.  \nAction: open cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 2 is empty. I will continue searching by moving to cabinet 3.  \nAction: go to cabinet 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 3 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 3 is closed, so I need to open it to check its contents.  \nAction: open cabinet 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 3. The cabinet 3 is open. In it, you see a box 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 3 contains a box, but no watch. I will continue searching by moving to cabinet 4.  \nAction: go to cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to check the state of cabinet 4. If it is closed, I should open it. If it is already open, I can inspect its contents.  \nAction: open cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 4. The cabinet 4 is open. In it, you see a tissuebox 3."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 4 contains a tissuebox, but no watch. I have checked all cabinets and shelves. I will now check the drawers, as they are also common places to store watches. I will start with drawer 1.  \nAction: go to drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Drawer 1 is closed, so I need to open it to check its contents.  \nAction: open drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 1. The drawer 1 is open. In it, you see a watch 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I found a watch (watch 1) in drawer 1. Now I need to take the watch and put it in the safe.  \nAction: take watch 1 from drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You pick up the watch 1 from the drawer 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I have picked up the watch. Now I need to go to the safe and put the watch inside.  \nAction: go to safe 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The safe 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The safe is closed, so I need to open it before I can place the watch inside.  \nAction: open safe 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the safe 1. The safe 1 is open. In it, you see a vase 3, and a vase 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The safe is open, and I can now place the watch inside. I will put the watch in the safe.  \nAction: put watch 1 in/on safe 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You put the watch 1 in/on the safe 1."
+        }
+    ]
+}

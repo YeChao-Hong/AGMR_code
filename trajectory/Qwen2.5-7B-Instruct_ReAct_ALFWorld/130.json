@@ -1,0 +1,340 @@
+{
+    "meta": {
+        "steps": 40,
+        "reward": false,
+        "finished": true,
+        "success": false,
+        "terminate_reason": "max_steps",
+        "error": "eval_agent/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Mug-None-Cabinet-10/trial_T20190909_021200_669381/game.tw-pddl",
+        "memory_used": false,
+        "memory_match_method": null,
+        "memory_matched_task": null,
+        "memory_similarity": null
+    },
+    "conversations": [
+        {
+            "from": "human",
+            "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. \nFor each of your turn, you will be given the observation of the last turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\\nAction: your next action\".\n\nThe available actions are:\n1. go to {recep}\n2. take {obj} from {recep}\n3. put {obj} in/on {recep}\n4. open {recep}\n5. close {recep}\n6. toggle {obj} {recep}\n7. clean {obj} with {recep}\n8. heat {obj} with {recep}\n9. cool {obj} with {recep}\nwhere {obj} and {recep} correspond to objects and receptacles.\nAfter your each turn, the environment will give you immediate feedback based on which you plan your next few steps. if the envrionment output \"Nothing happened\", that means the previous action is invalid and you should try more options.\n\nYour response should use the following format:\n\nThought: <your thoughts>\nAction: <your next action>\nNow, here is the task.\nYou are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nYour task is to: heat some mug and put it in cabinet."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: To complete the task, I first need to find a mug. Mugs are commonly found in cabinets or on countertops. I will start by checking the countertops.\nAction: go to countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 1, you see a creditcard 1, and a potato 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The mug is not on countertop 1. I will check the other countertops.\nAction: go to countertop 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 2, you see a butterknife 1, a knife 1, a peppershaker 2, a spoon 1, a tomato 1, a vase 3, and a vase 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The mug is not on countertop 2 either. I will now check the cabinets.\nAction: go to cabinet 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 1, you see a vase 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The mug is not in cabinet 1. I will check the other cabinets.\nAction: go to cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 2 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to open the cabinet to check if there is a mug inside.\nAction: open cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see a dishsponge 1, and a glassbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The mug is not in cabinet 2. I will check the remaining cabinets.\nAction: go to cabinet 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 3, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The mug is not in cabinet 3. I will check the remaining cabinets.\nAction: go to cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 4, you see a mug 1, and a soapbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I have found a mug in cabinet 4. Now I need to take it and heat it.\nAction: take mug 1 from cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You pick up the mug 1 from the cabinet 4."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Now that I have the mug, I need to find a suitable place to heat it. The microwave is the most appropriate option.\nAction: go to microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The microwave 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to open the microwave to heat the mug.\nAction: open microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the microwave 1. The microwave 1 is open. In it, you see a cup 1, and a egg 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Now that the microwave is open, I can heat the mug.\nAction: heat mug 1 with microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You heat the mug 1 using the microwave 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The mug is now heated. The next step is to find a suitable place to put it in the cabinet.\nAction: go to cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 2 is open. In it, you see a dishsponge 1, and a glassbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Cabinet 2 is already open and has a dishsponge and a glassbottle inside. I will put the heated mug in cabinet 2.\nAction: put mug 1 in cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the mug is too large to fit in the cabinet 2 or the action is not supported. I will try cabinet 4 instead.\nAction: put mug 1 in/on cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the mug is too large to fit in the cabinet 4 or the action is not supported. I will try cabinet 1 instead.\nAction: put mug 1 in/on cabinet 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the mug is too large to fit in the cabinet 1 or the action is not supported. I will try cabinet 3 instead.\nAction: put mug 1 in/on cabinet 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the mug is too large to fit in the cabinet 3 or the action is not supported. I will try cabinet 5 instead.\nAction: put mug 1 in/on cabinet 5"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the mug is too large to fit in the cabinet 5 or the action is not supported. I will try cabinet 6 instead.\nAction: put mug 1 in/on cabinet 6"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the mug is too large to fit in the cabinet 6 or the action is not supported. I will try putting the mug on the countertop instead.\nAction: put mug 1 on countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the countertop is not supported. I will try putting the mug on another countertop.\nAction: put mug 1 on countertop 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the countertop is not supported. I will try putting the mug on the shelf instead.\nAction: put mug 1 on shelf 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the shelf is not supported. I will try putting the mug on another shelf.\nAction: put mug 1 on shelf 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the shelf is not supported. I will try putting the mug on the shelf 3.\nAction: put mug 1 on shelf 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the shelf is not supported. I will try putting the mug in the fridge instead.\nAction: put mug 1 in fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the fridge is not supported. I will try putting the mug in the garbage can.\nAction: put mug 1 in garbagecan 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the garbage can is not supported. I will try putting the mug in the sink basin.\nAction: put mug 1 in sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the sink basin is not supported. I will try putting the mug in the stoveburner.\nAction: put mug 1 in stoveburner 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the stoveburner is not supported. I will try putting the mug in the stoveburner 2.\nAction: put mug 1 in stoveburner 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the stoveburner is not supported. I will try putting the mug in the stoveburner 3.\nAction: put mug 1 in stoveburner 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the stoveburner is not supported. I will try putting the mug in the stoveburner 4.\nAction: put mug 1 in stoveburner 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the stoveburner is not supported. I will try putting the mug in the drawer.\nAction: put mug 1 in drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the drawer is not supported. I will try putting the mug in the drawer 2.\nAction: put mug 1 in drawer 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the drawer is not supported. I will try putting the mug in the drawer 3.\nAction: put mug 1 in drawer 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug in the drawer is not supported. I have exhausted all possible actions to put the mug in a receptacle. I will try putting the mug on the countertop again.\nAction: put mug 1 on countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the countertop is not supported. I will try putting the mug on the countertop 2 again.\nAction: put mug 1 on countertop 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the countertop is not supported. I will try putting the mug on the countertop 3.\nAction: put mug 1 on countertop 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: It seems like the action to put the mug on the countertop is not supported. I have tried all possible actions and receptacles, but the action to put the mug is not supported. I will end the attempt.\nAction: end"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: Since the action to put the mug in any receptacle is not supported, I will end the attempt.\nAction: end"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The task cannot be completed due to the lack of supported actions to put the heated mug in a receptacle. I will end the attempt.\nAction: end"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The task cannot be completed as the required actions are not supported by the environment. I will end the attempt.\nAction: end"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        }
+    ]
+}

@@ -1,0 +1,11 @@
+{
+    "agent_class": "FastChatAgent",
+    "config": {
+        "controller_address": "http://localhost:21001",
+        "model_name": "Qwen/Qwen2.5-7B-Instruct",
+        "attention_use_hooks": true,
+        "max_new_tokens": 512,
+        "temperature": 0.0,
+        "attention_selected_heads": [[17, 18], [17, 19], [19, 15], [19, 17], [19, 22]]
+    }
+}

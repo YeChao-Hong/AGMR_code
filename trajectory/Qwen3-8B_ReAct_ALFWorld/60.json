@@ -1,0 +1,342 @@
+{
+    "meta": {
+        "steps": 40,
+        "reward": false,
+        "finished": true,
+        "success": false,
+        "terminate_reason": "max_steps",
+        "error": "eval_agent/data/alfworld/json_2.1.1/valid_unseen/pick_heat_then_place_in_recep-Apple-None-Fridge-10/trial_T20190906_182259_116320/game.tw-pddl",
+        "memory_used": false,
+        "memory_match_method": null,
+        "memory_matched_task": null,
+        "memory_similarity": null,
+        "attention_matrix": null,
+        "normed_attention_matrix": null
+    },
+    "conversations": [
+        {
+            "from": "human",
+            "value": "Interact with a household to solve a task. Imagine you are an intelligent agent in a household environment and your target is to perform actions to complete the task goal. At the beginning of your interactions, you will be given the detailed description of the current environment and your goal to accomplish. \nFor each of your turn, you will be given the observation of the last turn. You should first think about the current condition and plan for your future actions, and then output your action in this turn. Your output must strictly follow this format:\"Thought: your thoughts.\\nAction: your next action\".\n\nThe available actions are:\n1. go to {recep}\n2. take {obj} from {recep}\n3. put {obj} in/on {recep}\n4. open {recep}\n5. close {recep}\n6. toggle {obj} {recep}\n7. clean {obj} with {recep}\n8. heat {obj} with {recep}\n9. cool {obj} with {recep}\nwhere {obj} and {recep} correspond to objects and receptacles.\nAfter your each turn, the environment will give you immediate feedback based on which you plan your next few steps. if the envrionment output \"Nothing happened\", that means the previous action is invalid and you should try more options.\n\nYour response should use the following format:\n\nThought: <your thoughts>\nAction: <your next action>\nNow, here is the task.\nYou are in the middle of a room. Looking quickly around you, you see a cabinet 6, a cabinet 5, a cabinet 4, a cabinet 3, a cabinet 2, a cabinet 1, a coffeemachine 1, a countertop 3, a countertop 2, a countertop 1, a drawer 3, a drawer 2, a drawer 1, a fridge 1, a garbagecan 1, a microwave 1, a shelf 3, a shelf 2, a shelf 1, a sinkbasin 1, a stoveburner 4, a stoveburner 3, a stoveburner 2, a stoveburner 1, and a toaster 1.\nYour task is to: heat some apple and put it in fridge."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I need to find an apple and heat it. First, I should check where the apple might be. I'll start by searching in the fridge, cabinets, drawers, and countertops.  \nAction: go to fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The fridge 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The fridge is closed, so I need to open it to check if there is an apple inside.  \nAction: open fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the fridge 1. The fridge 1 is open. In it, you see a bread 3, a bread 2, a bread 1, a lettuce 1, a tomato 2, and a tomato 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in the fridge. I should check other locations such as the cabinets, drawers, or countertops where an apple might be stored. I'll start by checking the countertops.  \nAction: go to countertop 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 1, you see a cellphone 1, a creditcard 3, a creditcard 1, and a pan 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple on countertop 1. I will check the other countertops, such as countertop 2 and countertop 3, to see if the apple is there.  \nAction: go to countertop 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 2, you see a creditcard 2, a knife 2, a knife 1, a statue 1, and a tomato 3."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple on countertop 2. I will check countertop 3 next.  \nAction: go to countertop 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the countertop 3, you see a bowl 2, a bowl 1, a butterknife 1, a cellphone 3, a cellphone 2, a cup 1, a houseplant 1, a knife 3, a plate 3, a soapbottle 2, a spatula 1, a spoon 1, a vase 3, and a vase 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple on countertop 3. I will now check the cabinets, as apples are often stored in cabinets. I'll start with cabinet 1.  \nAction: go to cabinet 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 1, you see a glassbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in cabinet 1. I will check the other cabinets, starting with cabinet 2.  \nAction: go to cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 2 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The cabinet is closed, so I need to open it to check if there is an apple inside.  \nAction: open cabinet 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 2. The cabinet 2 is open. In it, you see a dishsponge 1, and a plate 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in cabinet 2. I will check the remaining cabinets, starting with cabinet 3.  \nAction: go to cabinet 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 3, you see a plate 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in cabinet 3. I will continue checking the remaining cabinets, starting with cabinet 4.  \nAction: go to cabinet 4"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the cabinet 4, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in cabinet 4. I will continue checking the remaining cabinets, starting with cabinet 5.  \nAction: go to cabinet 5"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 5 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The cabinet is closed, so I need to open it to check if there is an apple inside.  \nAction: open cabinet 5"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 5. The cabinet 5 is open. In it, you see a dishsponge 2, a peppershaker 1, and a soapbottle 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in cabinet 5. I will continue checking the remaining cabinets, starting with cabinet 6.  \nAction: go to cabinet 6"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The cabinet 6 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The cabinet is closed, so I need to open it to check if there is an apple inside.  \nAction: open cabinet 6"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the cabinet 6. The cabinet 6 is open. In it, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in cabinet 6. I will now check the drawers, as apples might be stored there. I'll start with drawer 1.  \nAction: go to drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The drawer is closed, so I need to open it to check if there is an apple inside.  \nAction: open drawer 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 1. The drawer 1 is open. In it, you see a fork 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in drawer 1. I will check the other drawers, starting with drawer 2.  \nAction: go to drawer 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 2 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The drawer is closed, so I need to open it to check if there is an apple inside.  \nAction: open drawer 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 2. The drawer 2 is open. In it, you see a fork 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in drawer 2. I will check drawer 3 next.  \nAction: go to drawer 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The drawer 3 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The drawer is closed, so I need to open it to check if there is an apple inside.  \nAction: open drawer 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the drawer 3. The drawer 3 is open. In it, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple in drawer 3. I will now check the shelves, as apples might be stored there. I'll start with shelf 1.  \nAction: go to shelf 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 1, you see a papertowelroll 1, a saltshaker 1, and a statue 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple on shelf 1. I will check the other shelves, starting with shelf 2.  \nAction: go to shelf 2"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 2, you see a dishsponge 3, a mug 1, and a vase 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple on shelf 2. I will check shelf 3 next.  \nAction: go to shelf 3"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the shelf 3, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: There is no apple on shelf 3. I will now check the sink basin, as apples might be washed there.  \nAction: go to sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the sinkbasin 1, you see a apple 3, a egg 3, a glassbottle 2, a potato 3, and a spoon 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I found an apple (apple 3) in the sink basin. Now I need to heat it. To heat the apple, I can use the microwave. I will go to the microwave and heat the apple.  \nAction: go to microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The microwave 1 is closed."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The microwave is closed, so I need to open it before I can heat the apple.  \nAction: open microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You open the microwave 1. The microwave 1 is open. In it, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The microwave is open and empty. Now I can place the apple inside and heat it.  \nAction: put apple 3 in microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The action \"put apple 3 in microwave 1\" did not work. I need to take the apple from the sink basin first before placing it in the microwave.  \nAction: take apple 3 from sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The action \"take apple 3 from sinkbasin 1\" did not work. I need to ensure I am at the sink basin and that the apple is accessible. I will go to the sink basin again and try to take the apple.  \nAction: go to sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: On the sinkbasin 1, you see a apple 3, a egg 3, a glassbottle 2, a potato 3, and a spoon 2."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I am back at the sink basin, and the apple is still there. I will now attempt to take the apple again.  \nAction: take apple 3 from sinkbasin 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You pick up the apple 3 from the sinkbasin 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I successfully took the apple from the sink basin. Now I will put it in the microwave and heat it.  \nAction: put apple 3 in microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The action \"put apple 3 in microwave 1\" did not work. I need to ensure the microwave is open and I am holding the apple. I will confirm the apple is in my inventory and the microwave is open, then try placing the apple in the microwave again.  \nAction: put apple 3 in microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The action \"put apple 3 in microwave 1\" is still not working. I need to check if I am at the microwave and if the apple is in my inventory. I will go to the microwave again and try to place the apple in it.  \nAction: go to microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The microwave 1 is open. In it, you see nothing."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I am at the microwave, and it is open. I now have the apple in my inventory, so I will attempt to place it in the microwave one more time.  \nAction: put apple 3 in microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The action \"put apple 3 in microwave 1\" is still not working. I need to ensure that the apple is in my inventory and that I am at the correct location. I will check my inventory and try again.  \nAction: toggle apple 3 microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The \"toggle\" action is not appropriate here. I need to focus on placing the apple in the microwave and heating it. I will try the \"put\" action again, ensuring I am at the microwave and holding the apple.  \nAction: put apple 3 in microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The \"put\" action is still not working. I need to consider if the apple is in my inventory or if there is an issue with the microwave. I will check my inventory and try to heat the apple directly if possible.  \nAction: toggle apple 3 microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The \"toggle\" action is not suitable for heating the apple. I need to use the correct action to heat the apple. Since I am holding the apple and the microwave is open, I will attempt to heat it directly.  \nAction: heat apple 3 with microwave 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: You heat the apple 3 using the microwave 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: The apple has been heated successfully using the microwave. Now I need to put the heated apple in the fridge. I will go to the fridge and place the apple inside.  \nAction: go to fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: The fridge 1 is open. In it, you see a bread 3, a bread 2, a bread 1, a lettuce 1, a tomato 2, and a tomato 1."
+        },
+        {
+            "from": "gpt",
+            "value": "Thought: I am at the fridge, and it is open. I will now put the heated apple in the fridge.  \nAction: put apple 3 in fridge 1"
+        },
+        {
+            "from": "human",
+            "value": "Observation: Nothing happens."
+        }
+    ]
+}
